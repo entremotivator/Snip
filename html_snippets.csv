@@ -1,0 +1,4 @@
+name,html_code
+Bold Text,<b>This is bold text</b>
+Italic Text,<em>This is italicized text</em>
+Red Text,<span style='color:red;'>Red</span>
