@@ -1,0 +1,6 @@
+name,html_code
+Hero Section,<section style='background-color:#f0f8ff;padding:50px;text-align:center;'><h1>Welcome to My Website</h1><p>Explore amazing features and content below.</p><a href='#features' style='padding:10px 20px;background-color:#007BFF;color:white;text-decoration:none;border-radius:5px;'>Get Started</a></section>
+Feature Card,<div style='border:1px solid #ddd;padding:20px;border-radius:10px;margin:10px;display:inline-block;width:250px;text-align:center;'><h3>Fast Performance</h3><p>Our service is optimized for speed and reliability.</p></div>
+Call to Action,<div style='background-color:#ffcc00;padding:40px;text-align:center;border-radius:10px;'><h2>Join Us Today!</h2><p>Sign up now and enjoy exclusive benefits.</p><button style='padding:10px 20px;background-color:#000;color:white;border:none;border-radius:5px;'>Sign Up</button></div>
+Testimonial,"<div style='border-left:4px solid #007BFF;padding:20px;margin:20px 0;'><p>""This product changed my life!""</p><span style='font-weight:bold;'>- Jane Doe</span></div>"
+Footer,<footer style='background-color:#333;color:white;padding:20px;text-align:center;'><p>&copy; 2025 MyWebsite. All rights reserved.</p></footer>
